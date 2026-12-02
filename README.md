@@ -31,6 +31,8 @@ conjunto de 2025.
 CienciaDados_CIN0208/
 ├── README.md                         # Instruções de instalação e reprodução
 ├── Projeto_CIN0208.ipynb             # EDA, processamento, experimentos e avaliação
+├── EmendasParlamentares.csv          # Base de dados utilizada no projeto
+├── Relatorio_Projeto_CIN0208.pdf     # Relatório do projeto
 └── saida/                            # Resultados gerados pelo notebook
     ├── emendas_proc.csv
     ├── resultados_knn.csv
@@ -40,10 +42,7 @@ CienciaDados_CIN0208/
 ```
 
 O notebook é autocontido: não requer scripts Python externos. Por solicitação
-de distribuição do projeto, o arquivo bruto `EmendasParlamentares.csv` não é
-incluído no repositório. Obtenha-o na área de [download de dados do Portal da
-Transparência](https://portaldatransparencia.gov.br/download-de-dados) e coloque-o
-na raiz do projeto com esse nome antes de executar localmente.
+de distribuição do projeto, o arquivo bruto `EmendasParlamentares.csv` está disponivel nesse repositório.
 
 ## Requisitos
 
@@ -99,9 +98,6 @@ python -m pip install \
   seaborn==0.13.2 \
   jupyter
 ```
-
-Baixe `EmendasParlamentares.csv` do Portal da Transparência e coloque-o na raiz
-do projeto. Inicie o Jupyter a partir dessa mesma pasta e abra o notebook:
 
 ```bash
 jupyter notebook Projeto_CIN0208.ipynb
